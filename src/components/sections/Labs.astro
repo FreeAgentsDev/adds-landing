@@ -7,6 +7,8 @@ interface Props {
 
 const { dict } = Astro.props;
 const l = dict.labs;
+const REPO = 'https://github.com/m1gue21/labs';
+const folders = ['06-wordpress-hackeado', '07-respaldos', '08-phishing-anatomia', '09-doble-factor-30min', '10-plan-incidentes'];
 ---
 <section id="labs" class="py-24 px-4" aria-labelledby="labs-heading">
   <div class="max-w-6xl mx-auto">
@@ -16,7 +18,7 @@ const l = dict.labs;
       <p class="text-slate-400 mt-4 text-lg">{l.subhead}</p>
     </div>
     <ul class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-      {l.items.map((item) => (
+      {l.items.map((item, i) => (
         <li class="reveal group rounded-2xl border border-white/10 bg-white/[0.03] p-6 hover:border-primary/30 transition-colors flex flex-col gap-3">
           <div class="flex items-center justify-between">
             <span class="material-symbols-outlined text-primary text-3xl" aria-hidden="true">{item.icon}</span>
@@ -25,9 +27,10 @@ const l = dict.labs;
           <h3 class="text-white font-bold">{item.title}</h3>
           <p class="text-slate-400 text-sm leading-relaxed"><span class="text-slate-200 font-semibold">{l.whatLabel}: </span>{item.what}</p>
           <p class="text-slate-400 text-sm leading-relaxed"><span class="text-slate-200 font-semibold">{l.resultLabel}: </span>{item.result}</p>
+          <a href={`${REPO}/tree/main/labs/${folders[i]}`} target="_blank" rel="noopener noreferrer" class="mt-auto text-primary text-sm font-semibold hover:underline">{l.codeLabel} →</a>
         </li>
       ))}
     </ul>
-    <p class="reveal text-slate-500 text-sm mt-8 text-center">{l.note}</p>
+    <p class="reveal text-slate-500 text-sm mt-8 text-center">{l.note} <a href={REPO} target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">{l.repoLabel} →</a></p>
   </div>
 </section>

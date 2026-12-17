@@ -163,6 +163,8 @@ export const es: Dictionary = {
     badge: 'Publicado',
     whatLabel: 'Qué muestra',
     resultLabel: 'Qué te llevas',
+    codeLabel: 'Ver código y pruebas',
+    repoLabel: 'Ver todos los labs en GitHub',
     items: [
       {
         icon: 'security',
@@ -195,7 +197,7 @@ export const es: Dictionary = {
         result: 'Una plantilla con la tabla de la primera hora y los contactos para completar antes de que ocurra algo.',
       },
     ],
-    note: 'Los materiales están disponibles si quieres revisarlos. Cada laboratorio se puede adaptar a tu negocio.',
+    note: 'El código y los materiales son públicos en GitHub. Cada laboratorio se puede adaptar a tu negocio.',
   },
 
   securityPage: {

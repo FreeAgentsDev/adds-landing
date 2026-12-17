@@ -66,6 +66,8 @@ export type Dictionary = {
     badge: string;
     whatLabel: string;
     resultLabel: string;
+    codeLabel: string;
+    repoLabel: string;
     items: { icon: string; title: string; what: string; result: string }[];
     note: string;
   };
