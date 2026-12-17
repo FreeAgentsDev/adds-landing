@@ -134,12 +134,12 @@ export const es: Dictionary = {
   security: {
     eyebrow: 'Seguridad',
     headline: 'Revisiones de seguridad para negocios que manejan datos de clientes.',
-    subhead: 'Revisamos lo que tu negocio usa en internet, siempre con tu autorización por escrito y dentro de un alcance acordado.',
+    subhead: 'Revisamos lo que tu negocio usa en internet, sin importar la tecnología con la que esté hecho, siempre con tu autorización por escrito y dentro de un alcance acordado.',
     items: [
-      { icon: 'web', title: 'Sitios WordPress y WooCommerce', body: 'Plugins, temas y versiones desactualizadas, formularios y subida de archivos.' },
+      { icon: 'web', title: 'Sitios web y tiendas en línea', body: 'Gestores de contenido como WordPress, tiendas y sitios a la medida: componentes desactualizados, formularios y subida de archivos.' },
       { icon: 'mail', title: 'Correo y dominio', body: 'SPF, DKIM y DMARC, para que nadie suplante el correo de tu empresa.' },
       { icon: 'key', title: 'Cuentas y accesos', body: 'Contraseñas débiles, doble factor de autenticación y accesos remotos.' },
-      { icon: 'api', title: 'Aplicaciones y APIs a la medida', body: 'Autorización por recurso, sesiones y límites de uso.' },
+      { icon: 'api', title: 'Aplicaciones y APIs a la medida', body: 'En Node.js, Python, Java, Go y más: autorización por recurso, sesiones y límites de uso.' },
       { icon: 'dns', title: 'Servidor y hosting', body: 'Versiones de PHP y del software, cabeceras de seguridad y HTTPS.' },
       { icon: 'shield_lock', title: 'Dependencias y datos expuestos', body: 'Librerías con fallos conocidos y secretos o datos de más en respuestas.' },
     ],
@@ -160,8 +160,8 @@ export const es: Dictionary = {
     items: [
       {
         icon: 'security',
-        title: 'Cómo detectar un WordPress comprometido',
-        what: 'Las señales de un sitio hackeado y una herramienta que solo lee y marca archivos PHP donde no deben estar y código que oculta lo que hace.',
+        title: 'Cómo detectar un sitio web comprometido',
+        what: 'Las señales de un sitio hackeado, con WordPress como ejemplo, y una herramienta que solo lee y marca archivos PHP donde no deben estar y código que oculta lo que hace.',
         result: 'Una lista de señales y los pasos, en orden, para responder en la primera hora.',
       },
       {

@@ -134,12 +134,12 @@ export const en: Dictionary = {
   security: {
     eyebrow: 'Security',
     headline: 'Security reviews for businesses that handle customer data.',
-    subhead: 'We review what your business uses online, always with your written authorization and within an agreed scope.',
+    subhead: 'We review what your business uses online, whatever technology it is built with, always with your written authorization and within an agreed scope.',
     items: [
-      { icon: 'web', title: 'WordPress and WooCommerce sites', body: 'Plugins, themes and outdated versions, forms and file uploads.' },
+      { icon: 'web', title: 'Websites and online stores', body: 'Content management systems like WordPress, stores and custom-built sites: outdated components, forms and file uploads.' },
       { icon: 'mail', title: 'Email and domain', body: 'SPF, DKIM and DMARC, so nobody can impersonate your company email.' },
       { icon: 'key', title: 'Accounts and access', body: 'Weak passwords, two-factor authentication and remote access.' },
-      { icon: 'api', title: 'Custom applications and APIs', body: 'Per-resource authorization, sessions and rate limits.' },
+      { icon: 'api', title: 'Custom applications and APIs', body: 'In Node.js, Python, Java, Go and more: per-resource authorization, sessions and rate limits.' },
       { icon: 'dns', title: 'Server and hosting', body: 'PHP and software versions, security headers and HTTPS.' },
       { icon: 'shield_lock', title: 'Dependencies and exposed data', body: 'Libraries with known flaws, plus secrets or excess data in responses.' },
     ],
@@ -160,8 +160,8 @@ export const en: Dictionary = {
     items: [
       {
         icon: 'security',
-        title: 'How to spot a compromised WordPress site',
-        what: 'The signs of a hacked site and a read-only tool that flags PHP files where they should not be and code that hides what it does.',
+        title: 'How to spot a compromised website',
+        what: 'The signs of a hacked site, with WordPress as the example, and a read-only tool that flags PHP files where they should not be and code that hides what it does.',
         result: 'A list of signs and the steps, in order, to respond in the first hour.',
       },
       {
