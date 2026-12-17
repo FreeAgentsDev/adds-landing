@@ -150,6 +150,48 @@ export const en: Dictionary = {
     note: 'We only work on our own systems or on clients\' systems with their written authorization.',
   },
 
+  labs: {
+    eyebrow: 'Labs',
+    headline: 'What happens to a business, explained with exercises you can see.',
+    subhead: 'Drills and guides in our own environments, with fictional data. None of this is done on third-party sites.',
+    badge: 'Published',
+    whatLabel: 'What it shows',
+    resultLabel: 'What you take away',
+    items: [
+      {
+        icon: 'security',
+        title: 'How to spot a compromised WordPress site',
+        what: 'The signs of a hacked site and a read-only tool that flags PHP files where they should not be and code that hides what it does.',
+        result: 'A list of signs and the steps, in order, to respond in the first hour.',
+      },
+      {
+        icon: 'backup',
+        title: 'Data loss and backups',
+        what: 'A drill with fictional data: 60 out of 200 files are deleted or damaged, with and without a backup.',
+        result: 'With a backup everything comes back and is verified identical; without one, what is lost stays lost. Includes the 3-2-1 rule.',
+      },
+      {
+        icon: 'phishing',
+        title: 'Anatomy of a phishing email',
+        what: 'An analyzer that reads a saved email and flags a mismatched sender, failed verification, misleading links and urgency.',
+        result: 'Six signs your team can learn in ten minutes.',
+      },
+      {
+        icon: 'key',
+        title: 'Two-factor authentication in 30 minutes',
+        what: 'A guided session to turn on the second factor on the accounts that matter most: email, bank, hosting and social media.',
+        result: 'A minute-by-minute plan, an account priority list and the most common mistakes.',
+      },
+      {
+        icon: 'assignment',
+        title: 'One-page incident response plan',
+        what: 'What to do in the first hour if an account or a site looks compromised, and who does it.',
+        result: 'A template with the first-hour table and contacts to fill in before anything happens.',
+      },
+    ],
+    note: 'The materials are available if you want to review them. Each lab can be adapted to your business.',
+  },
+
   process: {
     eyebrow: 'How we work',
     headline: 'We start with the business problem, not the technology.',

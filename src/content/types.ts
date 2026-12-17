@@ -57,6 +57,16 @@ export type Dictionary = {
     portfolioCta: string;
     note: string;
   };
+  labs: {
+    eyebrow: string;
+    headline: string;
+    subhead: string;
+    badge: string;
+    whatLabel: string;
+    resultLabel: string;
+    items: { icon: string; title: string; what: string; result: string }[];
+    note: string;
+  };
   process: {
     eyebrow: string;
     headline: string;

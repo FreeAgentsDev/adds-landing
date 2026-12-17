@@ -150,6 +150,48 @@ export const es: Dictionary = {
     note: 'Solo trabajamos sobre sistemas propios o de clientes que nos autorizan por escrito.',
   },
 
+  labs: {
+    eyebrow: 'Laboratorios',
+    headline: 'Lo que le pasa a un negocio, explicado con ejercicios que puedes ver.',
+    subhead: 'Simulacros y guías en entornos propios, con datos ficticios. Nada de esto se hace sobre sitios de terceros.',
+    badge: 'Publicado',
+    whatLabel: 'Qué muestra',
+    resultLabel: 'Qué te llevas',
+    items: [
+      {
+        icon: 'security',
+        title: 'Cómo detectar un WordPress comprometido',
+        what: 'Las señales de un sitio hackeado y una herramienta que solo lee y marca archivos PHP donde no deben estar y código que oculta lo que hace.',
+        result: 'Una lista de señales y los pasos, en orden, para responder en la primera hora.',
+      },
+      {
+        icon: 'backup',
+        title: 'Pérdida de datos y respaldos',
+        what: 'Un simulacro con datos ficticios: 60 de 200 archivos se borran o se dañan, con y sin respaldo.',
+        result: 'Con respaldo se recupera todo y se comprueba que es idéntico; sin respaldo, lo perdido no vuelve. Incluye la regla 3-2-1.',
+      },
+      {
+        icon: 'phishing',
+        title: 'Anatomía de un correo de phishing',
+        what: 'Un analizador que revisa un correo guardado y marca remitente distinto, verificación fallida, enlaces engañosos y urgencia.',
+        result: 'Seis señales que tu equipo puede aprender en diez minutos.',
+      },
+      {
+        icon: 'key',
+        title: 'Doble factor en 30 minutos',
+        what: 'Una sesión guiada para activar el segundo factor en las cuentas que más importan: correo, banco, hosting y redes.',
+        result: 'Un plan por minutos, la prioridad de cuentas y los errores más comunes.',
+      },
+      {
+        icon: 'assignment',
+        title: 'Plan de respuesta a incidentes en una página',
+        what: 'Qué hacer en la primera hora si una cuenta o un sitio se ve comprometido, y quién lo hace.',
+        result: 'Una plantilla con la tabla de la primera hora y los contactos para completar antes de que ocurra algo.',
+      },
+    ],
+    note: 'Los materiales están disponibles si quieres revisarlos. Cada laboratorio se puede adaptar a tu negocio.',
+  },
+
   process: {
     eyebrow: 'Cómo trabajamos',
     headline: 'Empezamos por el problema del negocio, no por la tecnología.',

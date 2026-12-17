@@ -1,0 +1,33 @@
+---
+import type { Dictionary } from '../../content';
+
+interface Props {
+  dict: Dictionary;
+}
+
+const { dict } = Astro.props;
+const l = dict.labs;
+---
+<section id="labs" class="py-24 px-4" aria-labelledby="labs-heading">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-14 max-w-3xl mx-auto reveal">
+      <p class="text-primary font-bold tracking-widest uppercase text-sm mb-3">{l.eyebrow}</p>
+      <h2 id="labs-heading" class="text-white text-3xl sm:text-4xl md:text-5xl font-black leading-tight">{l.headline}</h2>
+      <p class="text-slate-400 mt-4 text-lg">{l.subhead}</p>
+    </div>
+    <ul class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+      {l.items.map((item) => (
+        <li class="reveal group rounded-2xl border border-white/10 bg-white/[0.03] p-6 hover:border-primary/30 transition-colors flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span class="material-symbols-outlined text-primary text-3xl" aria-hidden="true">{item.icon}</span>
+            <span class="text-xs font-bold uppercase tracking-wider text-primary border border-primary/30 rounded-full px-3 py-1">{l.badge}</span>
+          </div>
+          <h3 class="text-white font-bold">{item.title}</h3>
+          <p class="text-slate-400 text-sm leading-relaxed"><span class="text-slate-200 font-semibold">{l.whatLabel}: </span>{item.what}</p>
+          <p class="text-slate-400 text-sm leading-relaxed"><span class="text-slate-200 font-semibold">{l.resultLabel}: </span>{item.result}</p>
+        </li>
+      ))}
+    </ul>
+    <p class="reveal text-slate-500 text-sm mt-8 text-center">{l.note}</p>
+  </div>
+</section>
