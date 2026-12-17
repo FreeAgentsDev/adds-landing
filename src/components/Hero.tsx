@@ -12,7 +12,7 @@ export default function Hero() {
               <span className="text-primary text-xs font-bold uppercase tracking-widest">Software Factory 4.0</span>
             </div>
             <div className="flex flex-col gap-4">
-              <h1 className="text-white text-4xl sm:text-5xl font-black leading-tight tracking-tight neon-glow">
+              <h1 className="text-white text-4xl sm:text-5xl font-semibold leading-tight tracking-tight neon-glow">
                 ¿Tu negocio pierde ventas por tecnología que no convierte?
               </h1>
               <p className="text-slate-300 text-lg sm:text-xl">

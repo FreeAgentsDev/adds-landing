@@ -34,7 +34,7 @@ export default function Solucion() {
           className="mb-16"
         >
           <h2 className="text-primary font-bold tracking-widest uppercase text-sm mb-4">Cómo lo hacemos</h2>
-          <h3 className="text-white text-3xl sm:text-4xl md:text-5xl font-black">
+          <h3 className="text-white text-3xl sm:text-4xl md:text-5xl font-semibold">
             Las piezas del <span className="text-gradient">Full Business Growth</span>
           </h3>
         </motion.div>
@@ -48,7 +48,7 @@ export default function Solucion() {
               transition={{ delay: i * 0.1 }}
               className="group card-hover p-8 rounded-2xl glass hover:border-primary/30 transition-all flex flex-col gap-5"
             >
-              <div className="size-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-background-dark transition-all duration-300 group-hover:shadow-[0_0_20px_rgba(19,200,236,0.4)]">
+              <div className="size-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-background-dark transition-all duration-300">
                 <span className="material-symbols-outlined text-3xl">{s.icon}</span>
               </div>
               <h4 className="text-lg font-bold text-white">{s.title}</h4>

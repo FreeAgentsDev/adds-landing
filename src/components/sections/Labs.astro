@@ -1,11 +1,16 @@
 ---
 import type { Dictionary } from '../../content';
+import type { Locale } from '../../i18n/config';
+import { localePath } from '../../i18n/utils';
 
 interface Props {
   dict: Dictionary;
+  locale: Locale;
 }
 
-const { dict } = Astro.props;
+const { dict, locale } = Astro.props;
+const es = locale === 'es';
+const base = localePath(locale, 'labs');
 const l = dict.labs;
 const REPO = 'https://github.com/m1gue21/labs';
 const folders = ['06-wordpress-hackeado', '07-respaldos', '08-phishing-anatomia', '09-doble-factor-30min', '10-plan-incidentes'];
@@ -14,7 +19,7 @@ const folders = ['06-wordpress-hackeado', '07-respaldos', '08-phishing-anatomia'
   <div class="max-w-6xl mx-auto">
     <div class="text-center mb-14 max-w-3xl mx-auto reveal">
       <p class="text-primary font-bold tracking-widest uppercase text-sm mb-3">{l.eyebrow}</p>
-      <h2 id="labs-heading" class="text-white text-3xl sm:text-4xl md:text-5xl font-black leading-tight">{l.headline}</h2>
+      <h2 id="labs-heading" class="text-white text-3xl sm:text-4xl md:text-5xl font-semibold leading-tight">{l.headline}</h2>
       <p class="text-slate-400 mt-4 text-lg">{l.subhead}</p>
     </div>
     <ul class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -27,10 +32,10 @@ const folders = ['06-wordpress-hackeado', '07-respaldos', '08-phishing-anatomia'
           <h3 class="text-white font-bold">{item.title}</h3>
           <p class="text-slate-400 text-sm leading-relaxed"><span class="text-slate-200 font-semibold">{l.whatLabel}: </span>{item.what}</p>
           <p class="text-slate-400 text-sm leading-relaxed"><span class="text-slate-200 font-semibold">{l.resultLabel}: </span>{item.result}</p>
-          <a href={`${REPO}/tree/main/labs/${folders[i]}`} target="_blank" rel="noopener noreferrer" class="mt-auto text-primary text-sm font-semibold hover:underline">{l.codeLabel} →</a>
+          <a href={`${base}/${folders[i]}`} class="mt-auto font-mono text-primary text-sm font-semibold hover:underline">▶ {es ? 'Ver simulación y detalle' : 'View simulation and details'} →</a>
         </li>
       ))}
     </ul>
-    <p class="reveal text-slate-500 text-sm mt-8 text-center">{l.note} <a href={REPO} target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">{l.repoLabel} →</a></p>
+    <p class="reveal text-slate-500 text-sm mt-8 text-center">{l.note} <a href={base} class="text-primary font-semibold hover:underline">{es ? 'Ver los 10 laboratorios' : 'See all 10 labs'} →</a> <span class="text-slate-600">·</span> <a href={REPO} target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white">GitHub ↗</a></p>
   </div>
 </section>

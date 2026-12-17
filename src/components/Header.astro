@@ -28,7 +28,7 @@ const navLinks = [
     <div class="flex items-center justify-between h-16 md:h-18">
       <a href={home} class="flex items-center gap-3 group" aria-label={`FreeAgents ${dict.nav.home}`}>
         <img src="/fa-logo.png" alt="FreeAgents" class="size-9 shrink-0 rounded-full object-cover ring-2 ring-primary/20 group-hover:ring-primary/50 transition-all" width="36" height="36" />
-        <span class="text-white text-lg font-black tracking-tight">Free<span class="text-primary">Agents</span></span>
+        <span class="text-white text-lg font-semibold tracking-tight">Free<span class="text-primary">Agents</span></span>
       </a>
       <nav class="hidden lg:flex gap-5 items-center" aria-label="Primary">
         {navLinks.map((link) => (
@@ -40,7 +40,7 @@ const navLinks = [
         <a href={clientsAppUrl('/login')} class="text-slate-400 hover:text-white transition-colors text-sm font-medium border border-slate-700 hover:border-primary/40 px-4 py-2 rounded-lg">
           {dict.nav.login}
         </a>
-        <a href={homeAnchors ? '#contact' : `${home}#contact`} class="bg-primary text-background-dark px-5 py-2 rounded-lg font-bold text-sm hover:shadow-[0_0_15px_rgba(19,200,236,0.4)] hover:brightness-110 transition-all">
+        <a href={homeAnchors ? '#contact' : `${home}#contact`} class="bg-primary text-background-dark px-5 py-2 rounded-lg font-bold text-sm hover:brightness-110 transition-all">
           {dict.nav.cta}
         </a>
       </nav>

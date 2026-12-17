@@ -37,7 +37,7 @@ export default function Testimonios() {
           <h2 className="text-primary font-bold tracking-widest uppercase text-sm mb-4">
             Testimonios
           </h2>
-          <h3 className="text-white text-3xl sm:text-4xl md:text-5xl font-black">
+          <h3 className="text-white text-3xl sm:text-4xl md:text-5xl font-semibold">
             Empresas que ya{' '}
             <span className="neon-glow">escalan con nosotros</span>
           </h3>

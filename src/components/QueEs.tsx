@@ -30,7 +30,7 @@ export default function QueEs() {
               viewport={{ once: true }}
             >
               <h2 className="text-primary font-bold tracking-widest uppercase text-sm mb-4">Por qué FreeAgents</h2>
-              <h3 className="text-white text-3xl sm:text-4xl md:text-5xl font-black mb-6">
+              <h3 className="text-white text-3xl sm:text-4xl md:text-5xl font-semibold mb-6">
                 El partner que tu negocio necesita <span className="text-gradient">para crecer</span>
               </h3>
               <p className="text-slate-400 text-lg mb-10 leading-relaxed">

@@ -19,7 +19,7 @@ export default function ComoTrabajamos() {
           className="text-center mb-16"
         >
           <h2 className="text-primary font-bold tracking-widest uppercase text-sm mb-4">Proceso</h2>
-          <h3 className="text-white text-3xl sm:text-4xl md:text-5xl font-black">Metodología de Escala</h3>
+          <h3 className="text-white text-3xl sm:text-4xl md:text-5xl font-semibold">Metodología de Escala</h3>
         </motion.div>
         <div className="relative">
           {/* Connecting line */}
@@ -36,11 +36,11 @@ export default function ComoTrabajamos() {
               >
                 <div className="relative">
                   <div
-                    className="size-16 rounded-full bg-background-dark border-2 border-primary/60 flex items-center justify-center shadow-[0_0_20px_rgba(19,200,236,0.2)] hover:shadow-[0_0_30px_rgba(19,200,236,0.4)] transition-shadow"
+                    className="size-16 rounded-full bg-background-dark border-2 border-primary/60 flex items-center justify-center transition-shadow"
                   >
                     <span className="material-symbols-outlined text-primary text-2xl">{step.icon}</span>
                   </div>
-                  <span className="absolute -top-2 -right-2 size-6 rounded-full bg-primary text-background-dark text-xs font-black flex items-center justify-center">
+                  <span className="absolute -top-2 -right-2 size-6 rounded-full bg-primary text-background-dark text-xs font-semibold flex items-center justify-center">
                     {step.num}
                   </span>
                 </div>

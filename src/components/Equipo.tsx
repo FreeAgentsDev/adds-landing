@@ -71,7 +71,7 @@ export default function Equipo() {
           <h2 className="text-primary font-bold tracking-widest uppercase text-sm mb-4">
             Equipo
           </h2>
-          <h3 className="text-white text-3xl sm:text-4xl md:text-5xl font-black mb-4">
+          <h3 className="text-white text-3xl sm:text-4xl md:text-5xl font-semibold mb-4">
             Las personas detrás de <span className="text-gradient">FreeAgents</span>
           </h3>
           <p className="text-slate-400 text-lg max-w-2xl mx-auto">
@@ -112,10 +112,10 @@ export default function Equipo() {
                   src={member.photo}
                   alt={member.name}
                   loading="lazy"
-                  className="size-24 rounded-full object-cover border-2 border-primary/20 group-hover:border-primary/50 transition-all mb-5 shadow-[0_0_20px_rgba(19,200,236,0.1)] group-hover:shadow-[0_0_30px_rgba(19,200,236,0.2)]"
+                  className="size-24 rounded-full object-cover border-2 border-primary/20 group-hover:border-primary/50 transition-all mb-5"
                 />
               ) : (
-                <div className="size-24 rounded-full bg-gradient-to-br from-primary/20 via-neon-purple/15 to-neon-pink/10 border-2 border-primary/20 group-hover:border-primary/50 transition-all flex items-center justify-center mb-5 shadow-[0_0_20px_rgba(19,200,236,0.1)] group-hover:shadow-[0_0_30px_rgba(19,200,236,0.2)]">
+                <div className="size-24 rounded-full bg-gradient-to-br from-primary/20 via-neon-purple/15 to-neon-pink/10 border-2 border-primary/20 group-hover:border-primary/50 transition-all flex items-center justify-center mb-5">
                   <span className="material-symbols-outlined text-primary/60 text-4xl">{member.icon}</span>
                 </div>
               )}

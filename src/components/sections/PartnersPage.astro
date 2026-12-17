@@ -19,7 +19,7 @@ const wa = `https://wa.me/${CONTACT.whatsappNumber}?text=${encodeURIComponent(di
     <p class="reveal inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-widest mb-6">
       {p.badge}
     </p>
-    <h1 id="partners-page-heading" class="reveal text-white text-4xl sm:text-5xl md:text-6xl font-black leading-tight mb-6">
+    <h1 id="partners-page-heading" class="reveal text-white text-4xl sm:text-5xl md:text-6xl font-semibold leading-tight mb-6">
       {p.headline}
     </h1>
     <p class="reveal text-slate-300 text-lg sm:text-xl leading-relaxed mb-8">{p.subhead}</p>
@@ -56,11 +56,11 @@ const wa = `https://wa.me/${CONTACT.whatsappNumber}?text=${encodeURIComponent(di
 
 <section class="py-16 px-4" aria-labelledby="how-partnership">
   <div class="max-w-5xl mx-auto">
-    <h2 id="how-partnership" class="reveal text-white text-3xl font-black text-center mb-10">{p.howItWorksTitle}</h2>
+    <h2 id="how-partnership" class="reveal text-white text-3xl font-semibold text-center mb-10">{p.howItWorksTitle}</h2>
     <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
       {p.howItWorks.map((step, i) => (
         <li class="reveal rounded-2xl border border-white/10 bg-white/[0.03] p-6">
-          <span class="text-primary font-black text-sm">0{i + 1}</span>
+          <span class="text-primary font-semibold text-sm">0{i + 1}</span>
           <h3 class="text-white font-bold text-lg mt-2 mb-2">{step.title}</h3>
           <p class="text-slate-400 text-sm leading-relaxed">{step.body}</p>
         </li>
@@ -72,7 +72,7 @@ const wa = `https://wa.me/${CONTACT.whatsappNumber}?text=${encodeURIComponent(di
 
 <section id="start" class="scroll-mt-24 py-20 px-4">
   <div class="max-w-3xl mx-auto text-center rounded-3xl border border-primary/30 bg-gradient-to-br from-primary/10 to-transparent p-10">
-    <h2 class="text-white text-3xl font-black mb-4">{p.startTitle}</h2>
+    <h2 class="text-white text-3xl font-semibold mb-4">{p.startTitle}</h2>
     <p class="text-slate-300 mb-8">{p.startSubhead}</p>
     <div class="flex flex-col sm:flex-row gap-4 justify-center">
       <a href={contactHash} class="bg-primary text-background-dark px-8 py-4 rounded-xl font-bold hover:brightness-110 transition-all">{p.primaryCta}</a>

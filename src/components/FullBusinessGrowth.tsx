@@ -48,7 +48,7 @@ export default function FullBusinessGrowth() {
           <h2 className="text-primary font-bold tracking-widest uppercase text-sm mb-4">
             Nuestro enfoque
           </h2>
-          <h3 className="text-white text-3xl sm:text-4xl md:text-5xl font-black mb-6">
+          <h3 className="text-white text-3xl sm:text-4xl md:text-5xl font-semibold mb-6">
             ¿Qué es <span className="text-gradient">Full Business Growth</span>?
           </h3>
         </motion.div>
@@ -75,16 +75,16 @@ export default function FullBusinessGrowth() {
               transition={{ delay: i * 0.1 }}
               className="group card-hover relative p-8 rounded-2xl glass hover:border-primary/30 transition-all flex flex-col gap-5 overflow-hidden"
             >
-              <span className="absolute -top-2 -right-1 text-[80px] font-black text-white/[0.03] leading-none select-none">
+              <span className="absolute -top-2 -right-1 text-[80px] font-semibold text-white/[0.03] leading-none select-none">
                 {p.num}
               </span>
               <div className={`absolute top-0 left-0 right-0 h-px bg-gradient-to-r ${p.color} opacity-0 group-hover:opacity-60 transition-opacity`} />
 
-              <div className="size-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-background-dark transition-all duration-300 group-hover:shadow-[0_0_20px_rgba(19,200,236,0.4)]">
+              <div className="size-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-background-dark transition-all duration-300">
                 <span className="material-symbols-outlined text-3xl">{p.icon}</span>
               </div>
               <div>
-                <h4 className="text-xl font-black text-white mb-1">{p.title}</h4>
+                <h4 className="text-xl font-semibold text-white mb-1">{p.title}</h4>
                 <p className="text-primary/80 text-sm font-semibold">{p.subtitle}</p>
               </div>
               <p className="text-slate-400 text-sm leading-relaxed">{p.desc}</p>

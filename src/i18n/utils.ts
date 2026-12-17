@@ -28,6 +28,11 @@ export function switchLocalePath(pathname: string, target: Locale): string {
     }
   }
 
+  // Páginas de detalle de laboratorio: /es/laboratorios/<slug> ↔ /en/labs/<slug>
+  if (rest.length === 2 && rest[0] === routeSlugs.labs[currentLocale]) {
+    return `${localePath(target, 'labs')}/${rest[1]}`;
+  }
+
   return localePath(target, routeKey);
 }
 
