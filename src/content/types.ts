@@ -46,6 +46,17 @@ export type Dictionary = {
     subhead: string;
     items: { icon: string; title: string; body: string }[];
   };
+  security: {
+    eyebrow: string;
+    headline: string;
+    subhead: string;
+    items: { icon: string; title: string; body: string }[];
+    steps: string;
+    cta: string;
+    whatsappMessage: string;
+    portfolioCta: string;
+    note: string;
+  };
   process: {
     eyebrow: string;
     headline: string;

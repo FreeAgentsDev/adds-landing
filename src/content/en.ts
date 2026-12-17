@@ -131,6 +131,25 @@ export const en: Dictionary = {
     ],
   },
 
+  security: {
+    eyebrow: 'Security',
+    headline: 'Security reviews for businesses that handle customer data.',
+    subhead: 'We review what your business uses online, always with your written authorization and within an agreed scope.',
+    items: [
+      { icon: 'web', title: 'WordPress and WooCommerce sites', body: 'Plugins, themes and outdated versions, forms and file uploads.' },
+      { icon: 'mail', title: 'Email and domain', body: 'SPF, DKIM and DMARC, so nobody can impersonate your company email.' },
+      { icon: 'key', title: 'Accounts and access', body: 'Weak passwords, two-factor authentication and remote access.' },
+      { icon: 'api', title: 'Custom applications and APIs', body: 'Per-resource authorization, sessions and rate limits.' },
+      { icon: 'dns', title: 'Server and hosting', body: 'PHP and software versions, security headers and HTTPS.' },
+      { icon: 'shield_lock', title: 'Dependencies and exposed data', body: 'Libraries with known flaws, plus secrets or excess data in responses.' },
+    ],
+    steps: 'Basic check at no cost. Full review quoted by scope, with a findings report and verification of the fixes.',
+    cta: 'Request a security review',
+    whatsappMessage: 'Hi FreeAgents, I would like to request a security review for my business.',
+    portfolioCta: 'See how Miguel works',
+    note: 'We only work on our own systems or on clients\' systems with their written authorization.',
+  },
+
   process: {
     eyebrow: 'How we work',
     headline: 'We start with the business problem, not the technology.',

@@ -131,6 +131,25 @@ export const es: Dictionary = {
     ],
   },
 
+  security: {
+    eyebrow: 'Seguridad',
+    headline: 'Revisiones de seguridad para negocios que manejan datos de clientes.',
+    subhead: 'Revisamos lo que tu negocio usa en internet, siempre con tu autorización por escrito y dentro de un alcance acordado.',
+    items: [
+      { icon: 'web', title: 'Sitios WordPress y WooCommerce', body: 'Plugins, temas y versiones desactualizadas, formularios y subida de archivos.' },
+      { icon: 'mail', title: 'Correo y dominio', body: 'SPF, DKIM y DMARC, para que nadie suplante el correo de tu empresa.' },
+      { icon: 'key', title: 'Cuentas y accesos', body: 'Contraseñas débiles, doble factor de autenticación y accesos remotos.' },
+      { icon: 'api', title: 'Aplicaciones y APIs a la medida', body: 'Autorización por recurso, sesiones y límites de uso.' },
+      { icon: 'dns', title: 'Servidor y hosting', body: 'Versiones de PHP y del software, cabeceras de seguridad y HTTPS.' },
+      { icon: 'shield_lock', title: 'Dependencias y datos expuestos', body: 'Librerías con fallos conocidos y secretos o datos de más en respuestas.' },
+    ],
+    steps: 'Chequeo básico sin costo. Revisión completa con cotización según el alcance, informe de hallazgos y verificación de las correcciones.',
+    cta: 'Pedir una revisión de seguridad',
+    whatsappMessage: 'Hola FreeAgents, quiero pedir una revisión de seguridad para mi negocio.',
+    portfolioCta: 'Ver cómo trabaja Miguel',
+    note: 'Solo trabajamos sobre sistemas propios o de clientes que nos autorizan por escrito.',
+  },
+
   process: {
     eyebrow: 'Cómo trabajamos',
     headline: 'Empezamos por el problema del negocio, no por la tecnología.',
