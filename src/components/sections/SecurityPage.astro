@@ -26,10 +26,10 @@ const portfolioHref = 'https://m1guedev.freeagentsdev.com/';
       <p class="mt-8 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 text-primary text-xs sm:text-sm font-bold">
         <span class="material-symbols-outlined text-base" aria-hidden="true">shield_lock</span>{p.badge}
       </p>
-      <h1 id="sec-hero" class="mt-6 text-white text-4xl sm:text-5xl md:text-6xl font-black leading-[1.05] tracking-tight">{p.headline}</h1>
+      <h1 id="sec-hero" class="mt-6 text-white text-4xl sm:text-5xl md:text-6xl font-semibold leading-[1.05] tracking-tight">{p.headline}</h1>
       <p class="mt-6 text-slate-300 text-lg sm:text-xl max-w-3xl mx-auto leading-relaxed">{p.subhead}</p>
       <div class="mt-10 flex flex-wrap items-center justify-center gap-3">
-        <a href={wa} target="_blank" rel="noopener noreferrer" class="inline-flex bg-primary text-background-dark px-7 py-3.5 rounded-xl font-bold hover:brightness-110 hover:shadow-[0_0_24px_rgba(19,200,236,0.35)] transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">{p.primaryCta}</a>
+        <a href={wa} target="_blank" rel="noopener noreferrer" class="inline-flex bg-primary text-background-dark px-7 py-3.5 rounded-xl font-bold hover:brightness-110 transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">{p.primaryCta}</a>
         <a href="#how" class="inline-flex border border-slate-500 text-slate-200 px-7 py-3.5 rounded-xl font-bold hover:border-primary/40 hover:bg-white/5 transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">{p.secondaryCta}</a>
       </div>
       <ul class="mt-12 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-slate-400 text-sm">
@@ -43,7 +43,7 @@ const portfolioHref = 'https://m1guedev.freeagentsdev.com/';
   <!-- What we review -->
   <section class="px-4 py-20" aria-labelledby="sec-review">
     <div class="max-w-6xl mx-auto">
-      <h2 id="sec-review" class="reveal text-white text-3xl sm:text-4xl font-black text-center mb-12">{p.reviewTitle}</h2>
+      <h2 id="sec-review" class="reveal text-white text-3xl sm:text-4xl font-semibold text-center mb-12">{p.reviewTitle}</h2>
       <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
         {dict.security.items.map((item) => (
           <li class="reveal group rounded-2xl border border-white/10 bg-white/[0.03] p-6 hover:border-primary/30 hover:-translate-y-0.5 transition-all">
@@ -59,11 +59,11 @@ const portfolioHref = 'https://m1guedev.freeagentsdev.com/';
   <!-- How -->
   <section id="how" class="px-4 py-20" aria-labelledby="sec-how">
     <div class="max-w-5xl mx-auto">
-      <h2 id="sec-how" class="reveal text-white text-3xl sm:text-4xl font-black text-center mb-12">{p.processTitle}</h2>
+      <h2 id="sec-how" class="reveal text-white text-3xl sm:text-4xl font-semibold text-center mb-12">{p.processTitle}</h2>
       <ol class="grid grid-cols-1 md:grid-cols-2 gap-4">
         {p.processSteps.map((s, i) => (
           <li class="reveal flex gap-5 rounded-2xl border border-white/10 bg-white/[0.03] p-6">
-            <span class="shrink-0 size-11 rounded-full bg-primary/15 text-primary font-black flex items-center justify-center" aria-hidden="true">{i + 1}</span>
+            <span class="shrink-0 size-11 rounded-full bg-primary/15 text-primary font-semibold flex items-center justify-center" aria-hidden="true">{i + 1}</span>
             <div>
               <h3 class="text-white font-bold mb-1">{s.title}</h3>
               <p class="text-slate-400 text-sm leading-relaxed">{s.body}</p>
@@ -78,14 +78,14 @@ const portfolioHref = 'https://m1guedev.freeagentsdev.com/';
   <section class="px-4 py-20" aria-labelledby="sec-levels">
     <div class="max-w-6xl mx-auto">
       <div class="reveal text-center max-w-2xl mx-auto mb-12">
-        <h2 id="sec-levels" class="text-white text-3xl sm:text-4xl font-black">{p.levelsTitle}</h2>
+        <h2 id="sec-levels" class="text-white text-3xl sm:text-4xl font-semibold">{p.levelsTitle}</h2>
         <p class="text-slate-400 mt-3">{p.levelsSubhead}</p>
       </div>
       <ul class="grid grid-cols-1 lg:grid-cols-3 gap-5 items-stretch">
         {p.levels.map((l) => (
-          <li class:list={['reveal flex flex-col rounded-2xl p-7 border', l.highlight ? 'border-primary/50 bg-gradient-to-b from-primary/10 to-transparent shadow-[0_0_40px_rgba(19,200,236,0.08)]' : 'border-white/10 bg-white/[0.03]']}>
+          <li class:list={['reveal flex flex-col rounded-2xl p-7 border', l.highlight ? 'border-primary/50 bg-gradient-to-b from-primary/10 to-transparent' : 'border-white/10 bg-white/[0.03]']}>
             <span class:list={['self-start text-xs font-bold uppercase tracking-wider rounded-full px-3 py-1 border', l.highlight ? 'text-background-dark bg-primary border-primary' : 'text-primary border-primary/30']}>{l.tag}</span>
-            <h3 class="text-white text-2xl font-black mt-4">{l.name}</h3>
+            <h3 class="text-white text-2xl font-semibold mt-4">{l.name}</h3>
             <p class="text-primary font-bold mt-1">{l.price}</p>
             <ul class="mt-5 space-y-3 text-slate-300 text-sm">
               {l.points.map((pt) => (
@@ -101,7 +101,7 @@ const portfolioHref = 'https://m1guedev.freeagentsdev.com/';
   <!-- Rules -->
   <section class="px-4 py-20" aria-labelledby="sec-rules">
     <div class="max-w-5xl mx-auto">
-      <h2 id="sec-rules" class="reveal text-white text-3xl sm:text-4xl font-black text-center mb-12">{p.rulesTitle}</h2>
+      <h2 id="sec-rules" class="reveal text-white text-3xl sm:text-4xl font-semibold text-center mb-12">{p.rulesTitle}</h2>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
         <div class="reveal rounded-2xl border border-primary/30 bg-primary/5 p-7">
           <h3 class="text-white font-bold text-lg mb-4">{p.rules.yesTitle}</h3>
@@ -123,7 +123,7 @@ const portfolioHref = 'https://m1guedev.freeagentsdev.com/';
   <section class="px-4 py-20" aria-labelledby="sec-report">
     <div class="reveal max-w-4xl mx-auto rounded-2xl border border-white/10 bg-white/[0.03] p-8 sm:p-10 text-center">
       <span class="material-symbols-outlined text-primary text-4xl" aria-hidden="true">description</span>
-      <h2 id="sec-report" class="text-white text-2xl sm:text-3xl font-black mt-3">{p.reportTitle}</h2>
+      <h2 id="sec-report" class="text-white text-2xl sm:text-3xl font-semibold mt-3">{p.reportTitle}</h2>
       <p class="text-slate-400 mt-3 max-w-2xl mx-auto">{p.reportBody}</p>
       <a href={portfolioHref} target="_blank" rel="noopener noreferrer" class="inline-flex mt-6 text-primary font-bold hover:underline">{dict.security.portfolioCta} →</a>
     </div>
@@ -132,7 +132,7 @@ const portfolioHref = 'https://m1guedev.freeagentsdev.com/';
   <!-- FAQ -->
   <section class="px-4 py-20" aria-labelledby="sec-faq">
     <div class="max-w-3xl mx-auto">
-      <h2 id="sec-faq" class="reveal text-white text-3xl sm:text-4xl font-black text-center mb-10">{p.faqTitle}</h2>
+      <h2 id="sec-faq" class="reveal text-white text-3xl sm:text-4xl font-semibold text-center mb-10">{p.faqTitle}</h2>
       <div class="space-y-3">
         {p.faq.map((f) => (
           <details class="reveal group rounded-xl border border-white/10 bg-white/[0.03] p-5 open:border-primary/30">
@@ -149,9 +149,9 @@ const portfolioHref = 'https://m1guedev.freeagentsdev.com/';
   <!-- Final CTA -->
   <section class="px-4 pb-24 pt-8" aria-labelledby="sec-final">
     <div class="reveal max-w-4xl mx-auto rounded-3xl border border-primary/40 bg-gradient-to-br from-primary/15 to-transparent p-10 sm:p-14 text-center">
-      <h2 id="sec-final" class="text-white text-3xl sm:text-4xl font-black">{p.finalTitle}</h2>
+      <h2 id="sec-final" class="text-white text-3xl sm:text-4xl font-semibold">{p.finalTitle}</h2>
       <p class="text-slate-300 mt-3 max-w-xl mx-auto">{p.finalBody}</p>
-      <a href={wa} target="_blank" rel="noopener noreferrer" class="inline-flex mt-8 bg-primary text-background-dark px-8 py-4 rounded-xl font-bold hover:brightness-110 hover:shadow-[0_0_24px_rgba(19,200,236,0.35)] transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">{p.primaryCta}</a>
+      <a href={wa} target="_blank" rel="noopener noreferrer" class="inline-flex mt-8 bg-primary text-background-dark px-8 py-4 rounded-xl font-bold hover:brightness-110 transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">{p.primaryCta}</a>
       <p class="text-slate-500 text-xs mt-6">{dict.security.note}</p>
     </div>
   </section>

@@ -1,0 +1,23 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import '../../../styles/global.css';
+import Background from '../../../components/Background.astro';
+import Header from '../../../components/Header.astro';
+import Footer from '../../../components/Footer.astro';
+import LabsIndex from '../../../labs/LabsIndex.astro';
+import { ui } from '../../../labs/data';
+import { getDictionary } from '../../../content';
+import { localePath } from '../../../i18n/utils';
+
+const locale = 'en' as const;
+const dict = getDictionary(locale);
+const base = localePath(locale, 'labs');
+---
+<Layout locale={locale} title={`${ui[locale].indexTitle} | FreeAgents`} description={ui[locale].indexIntro}>
+  <Background />
+  <Header locale={locale} dict={dict} homeAnchors={false} />
+  <main>
+    <LabsIndex lang={locale} hrefFor={(s) => `${base}/${s}`} first="business" />
+  </main>
+  <Footer locale={locale} dict={dict} />
+</Layout>

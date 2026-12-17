@@ -27,7 +27,7 @@ export default function Problema() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-white text-3xl sm:text-4xl md:text-5xl font-black mb-4">
+          <h2 className="text-white text-3xl sm:text-4xl md:text-5xl font-semibold mb-4">
             Cuando cada pieza va por su lado, el negocio no avanza
           </h2>
           <p className="text-slate-400 text-lg mb-14 max-w-2xl mx-auto">

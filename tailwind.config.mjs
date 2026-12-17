@@ -5,21 +5,22 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: '#13c8ec',
+        primary: '#3fc6e8',
+        kali: '#367bf0',
         'background-light': '#f6f8f8',
-        'background-dark': '#0f0a1f',
+        'background-dark': '#080b12',
         electric: { blue: '#3b82f6' },
         neon: {
-          blue: '#00d4ff',
-          cyan: '#00f5ff',
-          purple: '#a855f7',
-          violet: '#8b5cf6',
-          pink: '#ec4899',
-          magenta: '#d946ef',
+          blue: '#367bf0',
+          cyan: '#3fc6e8',
+          purple: '#367bf0',
+          violet: '#367bf0',
+          pink: '#3fc6e8',
+          magenta: '#367bf0',
         },
         indigo: {
-          deep: '#1e1b4b',
-          dark: '#312e81',
+          deep: '#0e141f',
+          dark: '#121a27',
         },
         space: {
           dark: '#0a0a1a',
@@ -28,8 +29,9 @@ export default {
         },
       },
       fontFamily: {
-        sans: ['Space Grotesk', 'system-ui', 'sans-serif'],
-        display: ['Space Grotesk', 'system-ui', 'sans-serif'],
+        sans: ['IBM Plex Sans', 'system-ui', 'sans-serif'],
+        display: ['IBM Plex Sans', 'system-ui', 'sans-serif'],
+        mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace'],
       },
       animation: {
         'float': 'float 6s ease-in-out infinite',
@@ -51,9 +53,15 @@ export default {
         },
       },
       boxShadow: {
-        'neon': '0 0 20px rgba(0, 212, 255, 0.3), 0 0 40px rgba(168, 85, 247, 0.2)',
-        'neon-strong': '0 0 30px rgba(0, 212, 255, 0.5), 0 0 60px rgba(168, 85, 247, 0.3)',
+        'neon': '0 0 0 1px rgba(54, 123, 240, 0.25)',
+        'neon-strong': '0 0 0 4px rgba(54, 123, 240, 0.18)',
         'glass': '0 8px 32px rgba(0, 0, 0, 0.2)',
+      },
+      borderRadius: {
+        lg: '6px',
+        xl: '6px',
+        '2xl': '8px',
+        '3xl': '10px',
       },
       backdropBlur: {
         xs: '2px',

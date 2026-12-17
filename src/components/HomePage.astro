@@ -13,7 +13,6 @@ import Labs from './sections/Labs.astro';
 import Process from './sections/Process.astro';
 import CaseStudies from './sections/CaseStudies.astro';
 import Why from './sections/Why.astro';
-import Team from './sections/Team.astro';
 import Tech from './sections/Tech.astro';
 import PartnersSection from './sections/PartnersSection.astro';
 import FinalCta from './sections/FinalCta.astro';
@@ -33,16 +32,15 @@ const dict = getDictionary(locale);
   <Background />
   <Header locale={locale} dict={dict} homeAnchors={true} />
   <main>
-    <Hero dict={dict} />
+    <Hero dict={dict} locale={locale} />
     <Trust locale={locale} dict={dict} />
     <Problems dict={dict} />
     <Solutions dict={dict} />
     <Security dict={dict} locale={locale} />
-    <Labs dict={dict} />
+    <Labs dict={dict} locale={locale} />
     <Process dict={dict} />
     <CaseStudies dict={dict} />
     <Why dict={dict} />
-    <Team dict={dict} />
     <Tech dict={dict} />
     <PartnersSection locale={locale} dict={dict} />
     <FinalCta locale={locale} dict={dict} />

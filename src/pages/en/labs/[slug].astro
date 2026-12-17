@@ -1,0 +1,31 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import '../../../styles/global.css';
+import Background from '../../../components/Background.astro';
+import Header from '../../../components/Header.astro';
+import Footer from '../../../components/Footer.astro';
+import LabDetail from '../../../labs/LabDetail.astro';
+import { labs, type Lab } from '../../../labs/data';
+import { getDictionary } from '../../../content';
+import { localePath } from '../../../i18n/utils';
+
+export function getStaticPaths() {
+  return labs.map((lab) => ({ params: { slug: lab.slug }, props: { lab } }));
+}
+
+const { lab } = Astro.props as { lab: Lab };
+const locale = 'en' as const;
+const dict = getDictionary(locale);
+const base = localePath(locale, 'labs');
+const cta = locale === 'es'
+  ? { title: '¿Quieres esta revisión en tu negocio?', text: 'Con autorización y alcance por escrito, revisamos lo mismo en tu sitio, correo o API y te entregamos el informe con la corrección.', btn: 'Agendar revisión de seguridad', href: `${localePath(locale)}#contact` }
+  : { title: 'Want this review for your business?', text: 'With written authorization and scope, we review the same things on your site, email or API and deliver a report with the fix.', btn: 'Book a security review', href: `${localePath(locale)}#contact` };
+---
+<Layout locale={locale} title={`Lab ${lab.n}: ${lab.title[locale]} | FreeAgents`} description={lab.summary[locale]}>
+  <Background />
+  <Header locale={locale} dict={dict} homeAnchors={false} />
+  <main>
+    <LabDetail lab={lab} lang={locale} indexHref={base} hrefFor={(s) => `${base}/${s}`} cta={cta} user="freeagents" />
+  </main>
+  <Footer locale={locale} dict={dict} />
+</Layout>

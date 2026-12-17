@@ -13,7 +13,7 @@ export default function FAQ({ dict }: Props) {
       <div className="max-w-3xl mx-auto">
         <div className="text-center mb-10">
           <p className="text-primary font-bold tracking-widest uppercase text-sm mb-3">{dict.faq.eyebrow}</p>
-          <h2 id="faq-heading" className="text-white text-3xl font-black">
+          <h2 id="faq-heading" className="text-white text-3xl font-semibold">
             {dict.faq.headline}
           </h2>
         </div>

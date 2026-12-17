@@ -1,134 +1,86 @@
 ---
-import type { Dictionary } from '../content';
-import { clientsAppUrl } from '../lib/clients-app';
+import type { Dictionary } from "../content";
+import type { Locale } from "../i18n/config";
+import { clientsAppUrl } from "../lib/clients-app";
 
 interface Props {
   dict: Dictionary;
+  locale?: Locale;
 }
 
-const { dict } = Astro.props;
+const { dict, locale = "en" } = Astro.props;
 const { hero } = dict;
----
-<section id="hero" class="relative overflow-hidden pt-24 pb-24 px-4 min-h-[85vh] flex items-center">
-  <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[480px] h-[480px] rounded-full bg-gradient-to-br from-primary/12 via-neon-purple/8 to-transparent pointer-events-none" aria-hidden="true" />
-  <div class="hero-grid" aria-hidden="true">
-    <div class="hero-grid-inner" />
-  </div>
-  <div class="hero-horizon" aria-hidden="true" />
+const es = locale === "es";
 
+// Mismos pasos de la sección "Cómo trabajamos" (sin métricas nuevas)
+const steps = es
+  ? [["discovery", "operación, restricciones y objetivos"], ["estrategia", "alcance, arquitectura y criterios de éxito"], ["diseño", "UX y flujos para usuarios reales"], ["desarrollo", "hitos claros, software funcionando pronto"], ["lanzamiento", "producción estable, equipo listo"], ["escala", "el producto evoluciona con el negocio"]]
+  : [["discovery", "operations, constraints and goals"], ["strategy", "scope, architecture and success criteria"], ["design", "UX and flows for real users"], ["build", "clear milestones, working software early"], ["launch", "stable production, team ready"], ["scale", "the product evolves with the business"]];
+const d = (i: number) => `animation-delay:${300 + i * 260}ms`;
+---
+
+<section id="hero" class="relative overflow-hidden pt-32 pb-24 px-4 min-h-[85vh] flex items-center">
   <div class="max-w-7xl mx-auto w-full relative z-10">
-    <div class="flex flex-col items-center text-center">
-      <div class="flex flex-col gap-7 max-w-3xl">
-        <div class="reveal inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 w-fit mx-auto backdrop-blur-sm">
-          <span class="relative flex h-2 w-2" aria-hidden="true">
-            <span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
-          </span>
-          <span class="text-primary text-xs font-bold uppercase tracking-widest">{hero.badge}</span>
+    <div class="grid items-center gap-14 lg:grid-cols-[1.1fr_1fr]">
+      <div class="flex flex-col gap-7">
+        <div class="reveal inline-flex items-center gap-2 px-3 py-1 rounded border border-kali/40 bg-kali/10 w-fit">
+          <span class="inline-flex rounded-full h-1.5 w-1.5 bg-primary" aria-hidden="true"></span>
+          <span class="text-primary text-[11px] font-mono font-medium uppercase tracking-wider">{hero.badge}</span>
         </div>
 
-        <h1 class="reveal reveal-delay-1 text-white text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black leading-[1.1] tracking-tight">
+        <h1 class="reveal reveal-delay-1 text-white text-4xl sm:text-5xl lg:text-6xl font-semibold leading-[1.08] tracking-tight">
           {hero.headline}
         </h1>
 
-        <p class="reveal reveal-delay-2 text-slate-300 text-lg sm:text-xl md:text-2xl leading-relaxed">
+        <p class="reveal reveal-delay-2 text-slate-400 text-lg sm:text-xl leading-relaxed max-w-xl">
           {hero.subhead}
         </p>
 
-        <div class="reveal reveal-delay-3 flex flex-col sm:flex-row gap-4 justify-center items-center">
+        <div class="reveal reveal-delay-3 flex flex-col sm:flex-row gap-3">
           <a
             href="#contact"
-            class="group relative bg-primary text-background-dark px-8 py-4 rounded-xl font-bold text-lg transition-all inline-flex items-center gap-2 shadow-[0_0_25px_rgba(19,200,236,0.3)] hover:shadow-[0_0_40px_rgba(19,200,236,0.5)] hover:scale-[1.02] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+            class="bg-primary text-background-dark px-6 py-3.5 rounded-md text-[15px] transition-all inline-flex items-center justify-center gap-2 hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
           >
-            {hero.primaryCta}
+            <span class="opacity-60" aria-hidden="true">$</span> {hero.primaryCta}
           </a>
           <a
             href="#solutions"
-            class="group border border-slate-600 text-slate-300 px-8 py-4 rounded-xl font-bold text-lg hover:bg-white/5 hover:border-primary/40 transition-all inline-flex items-center gap-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+            class="group border border-[#26324a] text-slate-200 px-6 py-3.5 rounded-md font-mono font-medium text-[15px] hover:border-primary hover:text-primary transition-all inline-flex items-center justify-center gap-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
           >
             {hero.secondaryCta}
             <span class="material-symbols-outlined text-lg transition-transform group-hover:translate-x-0.5" aria-hidden="true">arrow_forward</span>
           </a>
         </div>
 
-        <p class="reveal reveal-delay-3 text-slate-500 text-sm tracking-wide">{hero.note}</p>
+        <p class="reveal reveal-delay-3 text-slate-500 text-xs font-mono">{hero.note}</p>
 
         <a
-          href={clientsAppUrl('/catalogo')}
-          class="reveal reveal-delay-3 group inline-flex items-center gap-2 mx-auto text-sm font-semibold text-neon-purple hover:text-primary transition-colors"
+          href={clientsAppUrl("/catalogo")}
+          class="reveal reveal-delay-3 group inline-flex items-center gap-2 w-fit text-sm font-medium text-kali hover:text-primary transition-colors"
         >
           {hero.localCta}
           <span class="material-symbols-outlined text-base transition-transform group-hover:translate-x-0.5" aria-hidden="true">arrow_forward</span>
         </a>
       </div>
+
+      <div class="reveal reveal-delay-2 min-w-0">
+        <div class="terminal" role="img" aria-label={es ? "Terminal con las etapas de un proyecto de FreeAgents" : "Terminal showing the stages of a FreeAgents project"}>
+          <div class="terminal-bar" aria-hidden="true">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="ml-2">freeagents@build: ~/{es ? "tu-negocio" : "your-business"}</span>
+          </div>
+          <div class="terminal-body" aria-hidden="true">
+            <div class="line step" style={d(0)}><span class="t-blue">┌──(</span><span class="t-cyan">freeagents㉿build</span><span class="t-blue">)-[</span><span class="t-white">~/{es ? "tu-negocio" : "your-business"}</span><span class="t-blue">]</span></div>
+            <div class="line step" style={d(0)}><span class="t-blue">└─$</span> <span class="t-white">./{es ? "proyecto" : "project"}</span> --{es ? "desde" : "from"}=idea --{es ? "hasta" : "to"}=prod</div>
+            {steps.map(([k, v], i) => (
+              <div class="line step" style={d(1 + i)}><span class="t-ok">[✓]</span> <span class="t-white">{k.padEnd(12, " ")}</span><span class="t-muted">{v}</span></div>
+            ))}
+            <div class="line step mt-3" style={d(7)}><span class="t-cyan">[i]</span> {es ? "revisión de seguridad disponible en cada etapa" : "security review available at every stage"}</div>
+            <div class="line step mt-3" style={d(8)}><span class="t-blue">┌──(</span><span class="t-cyan">freeagents㉿build</span><span class="t-blue">)-[</span><span class="t-white">~</span><span class="t-blue">]</span></div>
+            <div class="line step" style={d(8)}><span class="t-blue">└─$</span> <span class="term-cursor"></span></div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
-
-<style>
-  .hero-grid {
-    position: absolute;
-    bottom: 0;
-    left: -20%;
-    right: -20%;
-    height: 55%;
-    perspective: 350px;
-    overflow: hidden;
-    pointer-events: none;
-    mask-image: linear-gradient(to top, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.2) 40%, transparent 70%);
-    -webkit-mask-image: linear-gradient(to top, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.2) 40%, transparent 70%);
-  }
-
-  .hero-grid-inner {
-    position: absolute;
-    inset: 0;
-    transform: rotateX(60deg);
-    transform-origin: center top;
-    background-image:
-      linear-gradient(rgba(0, 212, 255, 0.12) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(0, 212, 255, 0.12) 1px, transparent 1px);
-    background-size: 60px 60px;
-  }
-
-  @media (min-width: 768px) and (prefers-reduced-motion: no-preference) {
-    .hero-grid-inner {
-      animation: grid-scroll 8s linear infinite;
-    }
-    .hero-horizon {
-      animation: horizon-pulse 6s ease-in-out infinite;
-    }
-  }
-
-  @keyframes grid-scroll {
-    0%   { background-position: 0 0; }
-    100% { background-position: 0 60px; }
-  }
-
-  .hero-horizon {
-    position: absolute;
-    bottom: 42%;
-    left: 0;
-    right: 0;
-    height: 2px;
-    background: linear-gradient(90deg, transparent 5%, rgba(0, 212, 255, 0.3) 30%, rgba(168, 85, 247, 0.25) 50%, rgba(0, 212, 255, 0.3) 70%, transparent 95%);
-    box-shadow: 0 0 30px rgba(0, 212, 255, 0.2), 0 0 60px rgba(168, 85, 247, 0.1);
-    pointer-events: none;
-    opacity: 0.75;
-  }
-
-  @keyframes horizon-pulse {
-    0%, 100% { opacity: 0.55; }
-    50%      { opacity: 1; }
-  }
-
-  html.fa-paused .hero-grid-inner,
-  html.fa-paused .hero-horizon {
-    animation-play-state: paused !important;
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .hero-grid-inner,
-    .hero-horizon {
-      animation: none !important;
-    }
-  }
-</style>

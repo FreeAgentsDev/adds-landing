@@ -55,20 +55,20 @@ export default function Contacto() {
   return (
     <>
       <section className="py-24 px-4 bg-transparent" id="contacto">
-        <div className="max-w-7xl mx-auto relative overflow-hidden rounded-3xl border border-primary/30 bg-gradient-to-br from-indigo-900/45 via-slate-950/70 to-background-dark p-12 shadow-[0_0_70px_rgba(19,200,236,0.14)]">
+        <div className="max-w-7xl mx-auto relative overflow-hidden rounded-3xl border border-primary/30 bg-gradient-to-br from-indigo-900/45 via-slate-950/70 to-background-dark p-12">
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(19,200,236,0.18),transparent_45%),radial-gradient(ellipse_at_bottom_left,rgba(168,85,247,0.16),transparent_50%)]" />
           <div className="relative z-10 text-center">
-            <h2 className="text-white text-4xl md:text-5xl font-black mb-5">Hablemos de tu negocio</h2>
+            <h2 className="text-white text-4xl md:text-5xl font-semibold mb-5">Hablemos de tu negocio</h2>
             <p className="text-slate-200 text-lg sm:text-xl mb-10 max-w-2xl mx-auto">
               Agenda 30 minutos con nuestro equipo. Escuchamos tu situación, te damos un diagnóstico honesto y si hay fit, arrancamos.
             </p>
 
             <div className="w-full max-w-3xl mx-auto mb-10">
-              <div className="rounded-2xl p-[1.5px] bg-gradient-to-br from-primary/60 via-neon-purple/40 to-neon-pink/35 shadow-[0_0_45px_rgba(19,200,236,0.2)]">
+              <div className="rounded-2xl p-[1.5px] bg-gradient-to-br from-primary/60 via-neon-purple/40 to-neon-pink/35">
                 <div className="rounded-[calc(1rem-1.5px)] overflow-hidden bg-background-dark/85 backdrop-blur-md border border-white/10">
                   <div
                     className="calendly-inline-widget w-full"
-                    data-url="https://calendly.com/freeagentsdev/30min?hide_gdpr_banner=1&background_color=0f0a1f&text_color=ffffff&primary_color=13c8ec"
+                    data-url="https://calendly.com/freeagentsdev/30min?hide_gdpr_banner=1&background_color=0e141f&text_color=e6ebf2&primary_color=3fc6e8"
                     style={{ minWidth: '320px', height: '700px' }}
                   />
                 </div>
@@ -81,7 +81,7 @@ export default function Contacto() {
                 href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(DEFAULT_WHATSAPP_MESSAGE)}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-center gap-3 bg-[#25D366] text-white px-8 py-4 rounded-xl font-bold text-lg hover:brightness-110 transition-all shadow-[0_0_24px_rgba(37,211,102,0.45)]"
+                className="flex items-center justify-center gap-3 bg-[#25D366] text-white px-8 py-4 rounded-xl font-bold text-lg hover:brightness-110 transition-all"
               >
                 <svg viewBox="0 0 24 24" className="size-5 fill-current" aria-hidden="true">
                   <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.198.297-.768.966-.941 1.164-.173.198-.347.223-.644.075-.297-.149-1.255-.463-2.39-1.476-.883-.787-1.48-1.76-1.653-2.057-.174-.298-.019-.459.13-.607.134-.133.298-.347.446-.521.149-.173.198-.297.298-.495.099-.198.05-.372-.025-.521-.075-.149-.669-1.612-.916-2.206-.242-.579-.487-.5-.669-.509l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479s1.064 2.875 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.262.489 1.693.626.711.226 1.358.194 1.87.118.57-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.004 2.003c-5.514 0-9.99 4.475-9.99 9.99 0 1.764.46 3.49 1.335 5.013L2 22l5.146-1.315a9.95 9.95 0 0 0 4.857 1.258h.004c5.514 0 9.99-4.475 9.99-9.99 0-2.673-1.041-5.185-2.93-7.074a9.9 9.9 0 0 0-7.063-2.876m0 18.138h-.003a8.28 8.28 0 0 1-4.217-1.152l-.303-.18-3.054.78.815-2.976-.197-.306a8.3 8.3 0 0 1-1.273-4.414c0-4.59 3.736-8.327 8.33-8.327 2.223 0 4.312.865 5.883 2.437a8.27 8.27 0 0 1 2.438 5.89c-.002 4.592-3.738 8.328-8.42 8.328" />
@@ -154,7 +154,7 @@ export default function Contacto() {
       <a
         href="#contacto"
         id="floating-agendar"
-        className="fixed bottom-6 left-6 z-50 inline-flex items-center gap-2 rounded-full bg-primary text-background-dark px-5 py-3 font-bold shadow-[0_0_25px_rgba(19,200,236,0.4)] hover:shadow-[0_0_35px_rgba(19,200,236,0.6)] hover:brightness-110 transition-all opacity-0 translate-y-4 pointer-events-none"
+        className="fixed bottom-6 left-6 z-50 inline-flex items-center gap-2 rounded-full bg-primary text-background-dark px-5 py-3 font-bold hover:brightness-110 transition-all opacity-0 translate-y-4 pointer-events-none"
       >
         <span className="material-symbols-outlined text-xl">calendar_today</span>
         <span className="hidden sm:inline">Agendar</span>
@@ -163,13 +163,13 @@ export default function Contacto() {
       {/* Floating WhatsApp — right side */}
       <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-2">
         <details className="group">
-          <summary className="list-none cursor-pointer inline-flex items-center gap-2 rounded-full bg-[#25D366] text-white px-4 py-3 font-bold shadow-[0_0_25px_rgba(37,211,102,0.55)] hover:brightness-110 transition-all">
+          <summary className="list-none cursor-pointer inline-flex items-center gap-2 rounded-full bg-[#25D366] text-white px-4 py-3 font-bold hover:brightness-110 transition-all">
             <svg viewBox="0 0 24 24" className="size-6 fill-current shrink-0" aria-hidden="true">
               <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.198.297-.768.966-.941 1.164-.173.198-.347.223-.644.075-.297-.149-1.255-.463-2.39-1.476-.883-.787-1.48-1.76-1.653-2.057-.174-.298-.019-.459.13-.607.134-.133.298-.347.446-.521.149-.173.198-.297.298-.495.099-.198.05-.372-.025-.521-.075-.149-.669-1.612-.916-2.206-.242-.579-.487-.5-.669-.509l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479s1.064 2.875 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.262.489 1.693.626.711.226 1.358.194 1.87.118.57-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.004 2.003c-5.514 0-9.99 4.475-9.99 9.99 0 1.764.46 3.49 1.335 5.013L2 22l5.146-1.315a9.95 9.95 0 0 0 4.857 1.258h.004c5.514 0 9.99-4.475 9.99-9.99 0-2.673-1.041-5.185-2.93-7.074a9.9 9.9 0 0 0-7.063-2.876m0 18.138h-.003a8.28 8.28 0 0 1-4.217-1.152l-.303-.18-3.054.78.815-2.976-.197-.306a8.3 8.3 0 0 1-1.273-4.414c0-4.59 3.736-8.327 8.33-8.327 2.223 0 4.312.865 5.883 2.437a8.27 8.27 0 0 1 2.438 5.89c-.002 4.592-3.738 8.328-8.42 8.328" />
             </svg>
             <span className="hidden sm:inline">WhatsApp</span>
           </summary>
-          <div className="mb-2 w-[290px] max-w-[84vw] rounded-2xl border border-emerald-300/30 bg-slate-950/95 p-3 shadow-[0_0_35px_rgba(37,211,102,0.35)] backdrop-blur-xl">
+          <div className="mb-2 w-[290px] max-w-[84vw] rounded-2xl border border-emerald-300/30 bg-slate-950/95 p-3 backdrop-blur-xl">
             <p className="text-left text-xs uppercase tracking-wider text-emerald-300/90 mb-2">Escríbenos en 1 clic</p>
             <div className="flex flex-col gap-2">
               {quickMessages.map((message) => (

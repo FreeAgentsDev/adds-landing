@@ -97,12 +97,12 @@ export default function Contact({ dict }: Props) {
   return (
     <>
       <section className="py-24 px-4" id="contact" aria-labelledby="contact-heading">
-        <div className="max-w-7xl mx-auto relative overflow-hidden rounded-3xl border border-primary/30 bg-gradient-to-br from-indigo-900/45 via-slate-950/70 to-background-dark p-6 sm:p-12 shadow-[0_0_70px_rgba(19,200,236,0.14)]">
+        <div className="max-w-7xl mx-auto relative overflow-hidden rounded-3xl border border-[#26324a] bg-gradient-to-br from-[#0e141f] via-[#0b1019] to-background-dark p-6 sm:p-12">
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(19,200,236,0.18),transparent_45%),radial-gradient(ellipse_at_bottom_left,rgba(168,85,247,0.16),transparent_50%)]" aria-hidden="true" />
           <div className="relative z-10">
             <div className="text-center mb-10">
               <p className="text-primary font-bold tracking-widest uppercase text-sm mb-3">{c.eyebrow}</p>
-              <h2 id="contact-heading" className="text-white text-3xl md:text-5xl font-black mb-4">
+              <h2 id="contact-heading" className="text-white text-3xl md:text-5xl font-semibold mb-4">
                 {c.headline}
               </h2>
               <p className="text-slate-200 text-lg max-w-2xl mx-auto">{c.subhead}</p>
@@ -228,7 +228,7 @@ export default function Contact({ dict }: Props) {
       <a
         id="floating-agendar"
         href="#contact"
-        className="fixed bottom-6 right-6 z-40 opacity-0 translate-y-4 pointer-events-none transition-all duration-300 bg-primary text-background-dark px-5 py-3 rounded-full font-bold shadow-[0_0_24px_rgba(19,200,236,0.45)] hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+        className="fixed bottom-6 right-6 z-40 opacity-0 translate-y-4 pointer-events-none transition-all duration-300 bg-primary text-background-dark px-5 py-3 rounded-full font-bold hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
       >
         {c.floatingCta}
       </a>

@@ -4,7 +4,7 @@ export const CONTACT = {
   whatsappDisplay: '+57 300 494 0576',
   calendlyUrl: 'https://calendly.com/freeagentsdev/30min',
   calendlyEmbed:
-    'https://calendly.com/freeagentsdev/30min?hide_gdpr_banner=1&background_color=0f0a1f&text_color=ffffff&primary_color=13c8ec',
+    'https://calendly.com/freeagentsdev/30min?hide_gdpr_banner=1&background_color=0e141f&text_color=e6ebf2&primary_color=3fc6e8',
   instagram: 'https://www.instagram.com/freeagentsdev/',
   linkedin: 'https://www.linkedin.com/company/freeagentsdev/',
 } as const;

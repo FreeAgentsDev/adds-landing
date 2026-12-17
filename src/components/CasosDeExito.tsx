@@ -37,7 +37,7 @@ export default function CasosDeExito() {
           <h2 className="text-primary font-bold tracking-widest uppercase text-sm mb-4">
             Clientes
           </h2>
-          <h3 className="text-white text-3xl sm:text-4xl md:text-5xl font-black">
+          <h3 className="text-white text-3xl sm:text-4xl md:text-5xl font-semibold">
             Marcas que <span className="text-gradient">crecen con nosotros</span>
           </h3>
         </motion.div>
