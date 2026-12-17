@@ -1,0 +1,158 @@
+---
+import type { Dictionary } from '../../content';
+import type { Locale } from '../../i18n/config';
+import { CONTACT } from '../../content/shared';
+import { localePath } from '../../i18n/utils';
+
+interface Props {
+  locale: Locale;
+  dict: Dictionary;
+}
+
+const { locale, dict } = Astro.props;
+const p = dict.securityPage;
+const wa = `https://wa.me/${CONTACT.whatsappNumber}?text=${encodeURIComponent(p.whatsappMessage)}`;
+const portfolioHref = 'https://m1guedev.freeagentsdev.com/';
+---
+<div class="pt-16">
+  <!-- Hero -->
+  <section class="relative overflow-hidden px-4 pt-20 pb-24" aria-labelledby="sec-hero">
+    <div class="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
+      <div class="absolute left-1/2 top-0 h-[480px] w-[900px] -translate-x-1/2 rounded-full bg-primary/10 blur-[120px]"></div>
+      <div class="absolute inset-0 opacity-[0.07]" style="background-image: linear-gradient(rgba(19,200,236,.6) 1px, transparent 1px), linear-gradient(90deg, rgba(19,200,236,.6) 1px, transparent 1px); background-size: 48px 48px; mask-image: radial-gradient(ellipse at center top, black 30%, transparent 75%);"></div>
+    </div>
+    <div class="max-w-4xl mx-auto text-center">
+      <a href={localePath(locale, 'home')} class="text-slate-500 hover:text-primary text-sm font-semibold transition-colors">← {p.backHome}</a>
+      <p class="mt-8 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 text-primary text-xs sm:text-sm font-bold">
+        <span class="material-symbols-outlined text-base" aria-hidden="true">shield_lock</span>{p.badge}
+      </p>
+      <h1 id="sec-hero" class="mt-6 text-white text-4xl sm:text-5xl md:text-6xl font-black leading-[1.05] tracking-tight">{p.headline}</h1>
+      <p class="mt-6 text-slate-300 text-lg sm:text-xl max-w-3xl mx-auto leading-relaxed">{p.subhead}</p>
+      <div class="mt-10 flex flex-wrap items-center justify-center gap-3">
+        <a href={wa} target="_blank" rel="noopener noreferrer" class="inline-flex bg-primary text-background-dark px-7 py-3.5 rounded-xl font-bold hover:brightness-110 hover:shadow-[0_0_24px_rgba(19,200,236,0.35)] transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">{p.primaryCta}</a>
+        <a href="#how" class="inline-flex border border-slate-500 text-slate-200 px-7 py-3.5 rounded-xl font-bold hover:border-primary/40 hover:bg-white/5 transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">{p.secondaryCta}</a>
+      </div>
+      <ul class="mt-12 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-slate-400 text-sm">
+        {p.trustPoints.map((t) => (
+          <li class="inline-flex items-center gap-2"><span class="material-symbols-outlined text-primary text-lg" aria-hidden="true">check_circle</span>{t}</li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- What we review -->
+  <section class="px-4 py-20" aria-labelledby="sec-review">
+    <div class="max-w-6xl mx-auto">
+      <h2 id="sec-review" class="reveal text-white text-3xl sm:text-4xl font-black text-center mb-12">{p.reviewTitle}</h2>
+      <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        {dict.security.items.map((item) => (
+          <li class="reveal group rounded-2xl border border-white/10 bg-white/[0.03] p-6 hover:border-primary/30 hover:-translate-y-0.5 transition-all">
+            <span class="material-symbols-outlined text-primary text-3xl mb-4 block" aria-hidden="true">{item.icon}</span>
+            <h3 class="text-white font-bold mb-2">{item.title}</h3>
+            <p class="text-slate-400 text-sm leading-relaxed">{item.body}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- How -->
+  <section id="how" class="px-4 py-20" aria-labelledby="sec-how">
+    <div class="max-w-5xl mx-auto">
+      <h2 id="sec-how" class="reveal text-white text-3xl sm:text-4xl font-black text-center mb-12">{p.processTitle}</h2>
+      <ol class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        {p.processSteps.map((s, i) => (
+          <li class="reveal flex gap-5 rounded-2xl border border-white/10 bg-white/[0.03] p-6">
+            <span class="shrink-0 size-11 rounded-full bg-primary/15 text-primary font-black flex items-center justify-center" aria-hidden="true">{i + 1}</span>
+            <div>
+              <h3 class="text-white font-bold mb-1">{s.title}</h3>
+              <p class="text-slate-400 text-sm leading-relaxed">{s.body}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <!-- Levels -->
+  <section class="px-4 py-20" aria-labelledby="sec-levels">
+    <div class="max-w-6xl mx-auto">
+      <div class="reveal text-center max-w-2xl mx-auto mb-12">
+        <h2 id="sec-levels" class="text-white text-3xl sm:text-4xl font-black">{p.levelsTitle}</h2>
+        <p class="text-slate-400 mt-3">{p.levelsSubhead}</p>
+      </div>
+      <ul class="grid grid-cols-1 lg:grid-cols-3 gap-5 items-stretch">
+        {p.levels.map((l) => (
+          <li class:list={['reveal flex flex-col rounded-2xl p-7 border', l.highlight ? 'border-primary/50 bg-gradient-to-b from-primary/10 to-transparent shadow-[0_0_40px_rgba(19,200,236,0.08)]' : 'border-white/10 bg-white/[0.03]']}>
+            <span class:list={['self-start text-xs font-bold uppercase tracking-wider rounded-full px-3 py-1 border', l.highlight ? 'text-background-dark bg-primary border-primary' : 'text-primary border-primary/30']}>{l.tag}</span>
+            <h3 class="text-white text-2xl font-black mt-4">{l.name}</h3>
+            <p class="text-primary font-bold mt-1">{l.price}</p>
+            <ul class="mt-5 space-y-3 text-slate-300 text-sm">
+              {l.points.map((pt) => (
+                <li class="flex gap-2"><span class="material-symbols-outlined text-primary text-lg shrink-0" aria-hidden="true">check</span><span>{pt}</span></li>
+              ))}
+            </ul>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- Rules -->
+  <section class="px-4 py-20" aria-labelledby="sec-rules">
+    <div class="max-w-5xl mx-auto">
+      <h2 id="sec-rules" class="reveal text-white text-3xl sm:text-4xl font-black text-center mb-12">{p.rulesTitle}</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="reveal rounded-2xl border border-primary/30 bg-primary/5 p-7">
+          <h3 class="text-white font-bold text-lg mb-4">{p.rules.yesTitle}</h3>
+          <ul class="space-y-3 text-slate-300 text-sm">
+            {p.rules.yes.map((t) => (<li class="flex gap-2"><span class="material-symbols-outlined text-primary text-lg shrink-0" aria-hidden="true">check_circle</span>{t}</li>))}
+          </ul>
+        </div>
+        <div class="reveal rounded-2xl border border-white/10 bg-white/[0.03] p-7">
+          <h3 class="text-white font-bold text-lg mb-4">{p.rules.noTitle}</h3>
+          <ul class="space-y-3 text-slate-300 text-sm">
+            {p.rules.no.map((t) => (<li class="flex gap-2"><span class="material-symbols-outlined text-slate-500 text-lg shrink-0" aria-hidden="true">block</span>{t}</li>))}
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Report -->
+  <section class="px-4 py-20" aria-labelledby="sec-report">
+    <div class="reveal max-w-4xl mx-auto rounded-2xl border border-white/10 bg-white/[0.03] p-8 sm:p-10 text-center">
+      <span class="material-symbols-outlined text-primary text-4xl" aria-hidden="true">description</span>
+      <h2 id="sec-report" class="text-white text-2xl sm:text-3xl font-black mt-3">{p.reportTitle}</h2>
+      <p class="text-slate-400 mt-3 max-w-2xl mx-auto">{p.reportBody}</p>
+      <a href={portfolioHref} target="_blank" rel="noopener noreferrer" class="inline-flex mt-6 text-primary font-bold hover:underline">{dict.security.portfolioCta} →</a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="px-4 py-20" aria-labelledby="sec-faq">
+    <div class="max-w-3xl mx-auto">
+      <h2 id="sec-faq" class="reveal text-white text-3xl sm:text-4xl font-black text-center mb-10">{p.faqTitle}</h2>
+      <div class="space-y-3">
+        {p.faq.map((f) => (
+          <details class="reveal group rounded-xl border border-white/10 bg-white/[0.03] p-5 open:border-primary/30">
+            <summary class="cursor-pointer list-none text-white font-semibold flex items-center justify-between gap-4">
+              {f.q}<span class="material-symbols-outlined text-primary group-open:rotate-45 transition-transform" aria-hidden="true">add</span>
+            </summary>
+            <p class="text-slate-400 text-sm leading-relaxed mt-3">{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="px-4 pb-24 pt-8" aria-labelledby="sec-final">
+    <div class="reveal max-w-4xl mx-auto rounded-3xl border border-primary/40 bg-gradient-to-br from-primary/15 to-transparent p-10 sm:p-14 text-center">
+      <h2 id="sec-final" class="text-white text-3xl sm:text-4xl font-black">{p.finalTitle}</h2>
+      <p class="text-slate-300 mt-3 max-w-xl mx-auto">{p.finalBody}</p>
+      <a href={wa} target="_blank" rel="noopener noreferrer" class="inline-flex mt-8 bg-primary text-background-dark px-8 py-4 rounded-xl font-bold hover:brightness-110 hover:shadow-[0_0_24px_rgba(19,200,236,0.35)] transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">{p.primaryCta}</a>
+      <p class="text-slate-500 text-xs mt-6">{dict.security.note}</p>
+    </div>
+  </section>
+</div>

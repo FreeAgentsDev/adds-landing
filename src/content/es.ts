@@ -17,6 +17,11 @@ export const es: Dictionary = {
       description:
         'Proyectos reales para Kevin Jewelry, Prosejurix y ValmBeauty: reto, solución, tecnología y resultados.',
     },
+    security: {
+      title: 'Seguridad para negocios | FreeAgents',
+      description:
+        'Revisiones de seguridad para sitios, correo, cuentas y aplicaciones, con autorización por escrito, informe claro y verificación de las correcciones. Chequeo básico sin costo.',
+    },
     partners: {
       title: 'Programa de Partners | FreeAgents Business Development',
       description:
@@ -30,6 +35,7 @@ export const es: Dictionary = {
     caseStudies: 'Casos de éxito',
     process: 'Proceso',
     partners: 'Partners',
+    security: 'Seguridad',
     contact: 'Contacto',
     cta: 'Habla con FreeAgents',
     login: 'Entrar',
@@ -190,6 +196,70 @@ export const es: Dictionary = {
       },
     ],
     note: 'Los materiales están disponibles si quieres revisarlos. Cada laboratorio se puede adaptar a tu negocio.',
+  },
+
+  securityPage: {
+    badge: 'Seguridad para negocios que cuidan los datos de sus clientes',
+    headline: 'Descubre qué ve un atacante de tu negocio, antes de que lo vea.',
+    subhead: 'Revisamos tu sitio, tu correo, tus cuentas y tus aplicaciones, con tu autorización por escrito. Te entregamos un informe claro, en lenguaje de negocio, y comprobamos que lo corregido quedó cerrado.',
+    primaryCta: 'Pedir chequeo básico sin costo',
+    secondaryCta: 'Ver cómo trabajamos',
+    whatsappMessage: 'Hola FreeAgents, quiero pedir el chequeo básico de seguridad para mi negocio.',
+    trustPoints: ['Autorización y alcance por escrito', 'Informe en lenguaje claro', 'Verificación de las correcciones'],
+    reviewTitle: 'Qué revisamos',
+    processTitle: 'Cómo trabajamos',
+    processSteps: [
+      { title: 'Alcance y autorización', body: 'Acordamos por escrito qué se revisa, cuándo y qué queda por fuera. Sin ese documento no tocamos nada.' },
+      { title: 'Revisión controlada', body: 'Probamos con cuidado, sin afectar tu operación y sin extraer ni modificar datos reales.' },
+      { title: 'Informe de hallazgos', body: 'Cada hallazgo con evidencia, impacto para tu negocio y cómo corregirlo, ordenado por prioridad.' },
+      { title: 'Verificación', body: 'Cuando corriges, volvemos a revisar y confirmamos que el problema quedó cerrado.' },
+    ],
+    levelsTitle: 'Tres niveles, según lo que necesites',
+    levelsSubhead: 'Empiezas por lo básico y subes solo si hace falta. Las revisiones completas se cotizan según el alcance.',
+    levels: [
+      {
+        name: 'Chequeo básico',
+        price: 'Sin costo',
+        tag: 'Para empezar',
+        points: ['Lo que cualquier visitante puede ver de tu sitio y tu dominio', 'Correo: SPF, DKIM y DMARC', 'Resumen de una página con lo más importante'],
+        highlight: false,
+      },
+      {
+        name: 'Revisión estándar',
+        price: 'Cotización según alcance',
+        tag: 'La más pedida',
+        points: ['Pruebas autorizadas sobre tu sitio, servidor y aplicaciones', 'Informe con evidencia, impacto y cómo corregir', 'Nueva revisión después de corregir'],
+        highlight: true,
+      },
+      {
+        name: 'Revisión profunda',
+        price: 'Cotización según alcance',
+        tag: 'Para sistemas con usuarios',
+        points: ['Pruebas con sesión iniciada, por rol de usuario', 'APIs, permisos entre cuentas y lógica del negocio', 'Acompañamiento en las correcciones'],
+        highlight: false,
+      },
+    ],
+    rulesTitle: 'Reglas claras',
+    rules: {
+      yesTitle: 'Lo que hacemos',
+      yes: ['Trabajar solo con tu autorización por escrito', 'Definir el alcance antes de empezar', 'Probar sin afectar tu operación', 'Entregar un informe que se entienda'],
+      noTitle: 'Lo que nunca hacemos',
+      no: ['Revisar sistemas sin permiso', 'Tumbar tu sitio ni sobrecargarlo', 'Extraer o modificar datos reales de tus clientes', 'Presionarte con un hallazgo para que pagues'],
+    },
+    reportTitle: 'Un informe que puedes usar',
+    reportBody: 'Cada hallazgo trae qué se encontró, por qué importa para tu negocio y los pasos para corregirlo. Sirve para tu equipo técnico y también para quien toma las decisiones.',
+    faqTitle: 'Preguntas frecuentes',
+    faq: [
+      { q: '¿Necesitan acceso a mis sistemas?', a: 'Para el chequeo básico no: solo miramos lo que cualquier visitante puede ver. Para revisiones más profundas, el acceso se acuerda por escrito y se limita al alcance definido.' },
+      { q: '¿Pueden dañar mi sitio?', a: 'Definimos desde el principio qué pruebas se hacen y cuáles no. No hacemos pruebas que tumben o sobrecarguen tu sitio, y no tocamos datos reales.' },
+      { q: '¿Qué tecnologías revisan?', a: 'Sitios y tiendas en línea (gestores de contenido y desarrollos a la medida), correo y dominio, servidores y hosting, y aplicaciones y APIs en distintos lenguajes. Si es algo distinto, lo hablamos antes de cotizar.' },
+      { q: '¿Cuánto cuesta?', a: 'El chequeo básico no tiene costo. Las revisiones completas se cotizan según el tamaño y la complejidad de lo que se revisa; lo ves por escrito antes de empezar.' },
+      { q: '¿Corrigen lo que encuentran?', a: 'Te explicamos cómo corregirlo, y si quieres, FreeAgents también puede hacerlo como un servicio aparte.' },
+    ],
+    finalTitle: 'Empieza por el chequeo básico, sin costo.',
+    finalBody: 'Cuéntanos qué sitio o sistema usa tu negocio y te decimos qué podemos revisar.',
+    backHome: 'Inicio',
+    viewMore: 'Conocer el servicio de seguridad',
   },
 
   process: {

@@ -8,6 +8,7 @@ export const routeSlugs = {
   solutions: { en: 'solutions', es: 'soluciones' },
   caseStudies: { en: 'case-studies', es: 'casos-de-exito' },
   partners: { en: 'partners', es: 'partners' },
+  security: { en: 'security', es: 'seguridad' },
 } as const;
 
 export type RouteKey = keyof typeof routeSlugs;

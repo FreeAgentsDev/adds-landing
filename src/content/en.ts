@@ -17,6 +17,11 @@ export const en: Dictionary = {
       description:
         'Real software projects for Kevin Jewelry, Prosejurix and ValmBeauty — challenge, solution, technology and outcomes.',
     },
+    security: {
+      title: 'Security for businesses | FreeAgents',
+      description:
+        'Security reviews for websites, email, accounts and applications, with written authorization, a clear report and verification of the fixes. Free basic check.',
+    },
     partners: {
       title: 'Partner Program | FreeAgents Business Development',
       description:
@@ -30,6 +35,7 @@ export const en: Dictionary = {
     caseStudies: 'Case Studies',
     process: 'Process',
     partners: 'Partners',
+    security: 'Security',
     contact: 'Contact',
     cta: 'Talk to FreeAgents',
     login: 'Sign in',
@@ -190,6 +196,70 @@ export const en: Dictionary = {
       },
     ],
     note: 'The materials are available if you want to review them. Each lab can be adapted to your business.',
+  },
+
+  securityPage: {
+    badge: 'Security for businesses that protect their customers\' data',
+    headline: 'See what an attacker sees about your business, before they do.',
+    subhead: 'We review your website, email, accounts and applications, with your written authorization. You get a clear report in business language, and we confirm that what you fixed is closed.',
+    primaryCta: 'Request a free basic check',
+    secondaryCta: 'See how we work',
+    whatsappMessage: 'Hi FreeAgents, I would like to request the basic security check for my business.',
+    trustPoints: ['Written authorization and scope', 'Report in plain language', 'Verification of the fixes'],
+    reviewTitle: 'What we review',
+    processTitle: 'How we work',
+    processSteps: [
+      { title: 'Scope and authorization', body: 'We agree in writing on what is reviewed, when, and what stays out. Without that document we touch nothing.' },
+      { title: 'Controlled review', body: 'We test carefully, without disrupting your operation and without extracting or changing real data.' },
+      { title: 'Findings report', body: 'Each finding with evidence, business impact and how to fix it, ordered by priority.' },
+      { title: 'Verification', body: 'Once you fix things, we check again and confirm the problem is closed.' },
+    ],
+    levelsTitle: 'Three levels, depending on what you need',
+    levelsSubhead: 'You start with the basics and go further only if needed. Full reviews are quoted by scope.',
+    levels: [
+      {
+        name: 'Basic check',
+        price: 'Free',
+        tag: 'To get started',
+        points: ['What any visitor can see about your site and domain', 'Email: SPF, DKIM and DMARC', 'One-page summary of the most important points'],
+        highlight: false,
+      },
+      {
+        name: 'Standard review',
+        price: 'Quoted by scope',
+        tag: 'Most requested',
+        points: ['Authorized testing of your site, server and applications', 'Report with evidence, impact and how to fix', 'Re-check after you fix'],
+        highlight: true,
+      },
+      {
+        name: 'Deep review',
+        price: 'Quoted by scope',
+        tag: 'For systems with users',
+        points: ['Logged-in testing, per user role', 'APIs, permissions between accounts and business logic', 'Support during the fixes'],
+        highlight: false,
+      },
+    ],
+    rulesTitle: 'Clear rules',
+    rules: {
+      yesTitle: 'What we do',
+      yes: ['Work only with your written authorization', 'Define the scope before starting', 'Test without disrupting your operation', 'Deliver a report people can understand'],
+      noTitle: 'What we never do',
+      no: ['Review systems without permission', 'Take your site down or overload it', 'Extract or change your customers\' real data', 'Pressure you to pay because of a finding'],
+    },
+    reportTitle: 'A report you can use',
+    reportBody: 'Each finding says what was found, why it matters for your business and the steps to fix it. It works for your technical team and for whoever makes the decisions.',
+    faqTitle: 'Frequently asked questions',
+    faq: [
+      { q: 'Do you need access to my systems?', a: 'Not for the basic check: we only look at what any visitor can see. For deeper reviews, access is agreed in writing and limited to the defined scope.' },
+      { q: 'Can you break my site?', a: 'We define from the start which tests are run and which are not. We do not run tests that take your site down or overload it, and we do not touch real data.' },
+      { q: 'Which technologies do you review?', a: 'Websites and online stores (content management systems and custom builds), email and domain, servers and hosting, and applications and APIs in different languages. If it is something else, we discuss it before quoting.' },
+      { q: 'How much does it cost?', a: 'The basic check is free. Full reviews are quoted by the size and complexity of what is reviewed; you see it in writing before we start.' },
+      { q: 'Do you fix what you find?', a: 'We explain how to fix it, and if you want, FreeAgents can also do it as a separate service.' },
+    ],
+    finalTitle: 'Start with the free basic check.',
+    finalBody: 'Tell us which site or system your business uses and we will tell you what we can review.',
+    backHome: 'Home',
+    viewMore: 'Learn about the security service',
   },
 
   process: {

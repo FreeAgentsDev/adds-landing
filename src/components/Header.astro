@@ -16,6 +16,7 @@ const home = localePath(locale, 'home');
 
 const navLinks = [
   { href: homeAnchors ? '#solutions' : localePath(locale, 'solutions'), label: dict.nav.solutions },
+  { href: localePath(locale, 'security'), label: dict.nav.security },
   { href: homeAnchors ? '#cases' : localePath(locale, 'caseStudies'), label: dict.nav.caseStudies },
   { href: homeAnchors ? '#process' : `${home}#process`, label: dict.nav.process },
   { href: localePath(locale, 'partners'), label: dict.nav.partners },

@@ -6,6 +6,7 @@ export type Dictionary = {
     solutions: SeoBlock;
     caseStudies: SeoBlock;
     partners: SeoBlock;
+    security: SeoBlock;
   };
   nav: {
     home: string;
@@ -13,6 +14,7 @@ export type Dictionary = {
     caseStudies: string;
     process: string;
     partners: string;
+    security: string;
     contact: string;
     cta: string;
     login: string;
@@ -66,6 +68,31 @@ export type Dictionary = {
     resultLabel: string;
     items: { icon: string; title: string; what: string; result: string }[];
     note: string;
+  };
+  securityPage: {
+    badge: string;
+    headline: string;
+    subhead: string;
+    primaryCta: string;
+    secondaryCta: string;
+    whatsappMessage: string;
+    trustPoints: string[];
+    reviewTitle: string;
+    processTitle: string;
+    processSteps: { title: string; body: string }[];
+    levelsTitle: string;
+    levelsSubhead: string;
+    levels: { name: string; price: string; tag: string; points: string[]; highlight: boolean }[];
+    rulesTitle: string;
+    rules: { yes: string[]; no: string[]; yesTitle: string; noTitle: string };
+    reportTitle: string;
+    reportBody: string;
+    faqTitle: string;
+    faq: { q: string; a: string }[];
+    finalTitle: string;
+    finalBody: string;
+    backHome: string;
+    viewMore: string;
   };
   process: {
     eyebrow: string;
