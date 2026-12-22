@@ -1,7 +1,7 @@
 export const CONTACT = {
   email: 'freeagentsdev@gmail.com',
-  whatsappNumber: '573004940576',
-  whatsappDisplay: '+57 300 494 0576',
+  whatsappNumber: '573116010284',
+  whatsappDisplay: '+57 311 601 0284',
   calendlyUrl: 'https://calendly.com/freeagentsdev/30min',
   calendlyEmbed:
     'https://calendly.com/freeagentsdev/30min?hide_gdpr_banner=1&background_color=0e141f&text_color=e6ebf2&primary_color=3fc6e8',
