@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 
-const WHATSAPP_NUMBER = '573004940576';
-const WHATSAPP_DISPLAY = '300 494 0576';
+const WHATSAPP_NUMBER = '573116010284';
+const WHATSAPP_DISPLAY = '311 601 0284';
 const CALENDLY_URL = 'https://calendly.com/freeagentsdev/30min';
 const INSTAGRAM_URL = 'https://www.instagram.com/freeagentsdev/';
 const LINKEDIN_URL = 'https://www.linkedin.com/company/freeagentsdev/';
