@@ -6,6 +6,13 @@
   "installCommand": "npm install",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/chequeo",
+      "destination": "https://wa.me/573116010284?text=Hola%20FreeAgents%2C%20vi%20el%20video%20y%20quiero%20el%20chequeo%20de%20seguridad%20gratis.%20Mi%20p%C3%A1gina%20web%20es%3A%20",
+      "permanent": false
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

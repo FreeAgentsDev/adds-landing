@@ -12,7 +12,6 @@ export default function Contact({ dict }: Props) {
 
   useEffect(() => {
     const contactSection = document.getElementById('contact');
-    const btn = document.getElementById('floating-agendar');
     let script: HTMLScriptElement | null = null;
 
     const loadCalendly = () => {
@@ -37,24 +36,7 @@ export default function Contact({ dict }: Props) {
 
     if (contactSection && observer) observer.observe(contactSection);
 
-    const onScroll = () => {
-      if (!btn) return;
-      const scrollY = window.scrollY;
-      const showAfter = window.innerHeight * 0.8;
-      const contactTop = contactSection?.getBoundingClientRect().top ?? Infinity;
-      const isNearContact = contactTop < window.innerHeight * 1.2;
-      if (scrollY > showAfter && !isNearContact) {
-        btn.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
-        btn.classList.add('opacity-100', 'translate-y-0');
-      } else {
-        btn.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
-        btn.classList.remove('opacity-100', 'translate-y-0');
-      }
-    };
-    window.addEventListener('scroll', onScroll, { passive: true });
-
     return () => {
-      window.removeEventListener('scroll', onScroll);
       observer?.disconnect();
     };
   }, []);
@@ -225,13 +207,6 @@ export default function Contact({ dict }: Props) {
         </div>
       </section>
 
-      <a
-        id="floating-agendar"
-        href="#contact"
-        className="fixed bottom-6 right-6 z-40 opacity-0 translate-y-4 pointer-events-none transition-all duration-300 bg-primary text-background-dark px-5 py-3 rounded-full font-bold hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-      >
-        {c.floatingCta}
-      </a>
     </>
   );
 }
