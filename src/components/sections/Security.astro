@@ -1,7 +1,7 @@
 ---
 import type { Dictionary } from '../../content';
 import type { Locale } from '../../i18n/config';
-import { CONTACT } from '../../content/shared';
+import { freeCheckHref } from '../../lib/whatsapp';
 import { localePath } from '../../i18n/utils';
 
 interface Props {
@@ -11,7 +11,7 @@ interface Props {
 
 const { dict, locale } = Astro.props;
 const pageHref = localePath(locale, 'security');
-const whatsappHref = `https://wa.me/${CONTACT.whatsappNumber}?text=${encodeURIComponent(dict.security.whatsappMessage)}`;
+const whatsappHref = freeCheckHref(dict);
 const portfolioHref = 'https://m1guedev.freeagentsdev.com/';
 ---
 <section id="security" class="py-24 px-4" aria-labelledby="security-heading">
@@ -33,11 +33,11 @@ const portfolioHref = 'https://m1guedev.freeagentsdev.com/';
     <div class="reveal mt-10 rounded-2xl border border-primary/30 bg-gradient-to-br from-primary/10 to-transparent p-8 text-center">
       <p class="text-slate-200 max-w-2xl mx-auto mb-6">{dict.security.steps}</p>
       <div class="flex flex-wrap items-center justify-center gap-3">
-        <a href={pageHref} class="inline-flex bg-primary text-background-dark px-6 py-3 rounded-xl font-bold hover:brightness-110 transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
-          {dict.securityPage.viewMore}
-        </a>
-        <a href={whatsappHref} target="_blank" rel="noopener noreferrer" class="inline-flex border border-slate-500 text-slate-200 px-6 py-3 rounded-xl font-bold hover:border-primary/40 hover:bg-white/5 transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+        <a href={whatsappHref} target="_blank" rel="noopener noreferrer" class="inline-flex bg-primary text-background-dark px-6 py-3 rounded-xl font-bold hover:brightness-110 transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
           {dict.security.cta}
+        </a>
+        <a href={pageHref} class="inline-flex border border-slate-500 text-slate-200 px-6 py-3 rounded-xl font-bold hover:border-primary/40 hover:bg-white/5 transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+          {dict.securityPage.viewMore}
         </a>
         <a href={portfolioHref} target="_blank" rel="noopener noreferrer" class="inline-flex border border-slate-500 text-slate-200 px-6 py-3 rounded-xl font-bold hover:border-primary/40 hover:bg-white/5 transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
           {dict.security.portfolioCta}

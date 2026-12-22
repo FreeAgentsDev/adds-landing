@@ -1,0 +1,24 @@
+---
+import type { Locale } from '../i18n/config';
+import { getDictionary } from '../content';
+import { freeCheckHref } from '../lib/whatsapp';
+
+interface Props {
+  locale: Locale;
+}
+
+const dict = getDictionary(Astro.props.locale);
+---
+<a
+  href={freeCheckHref(dict)}
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label={dict.securityPage.primaryCta}
+  class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 rounded-full bg-[#25D366] px-5 py-3.5 font-bold text-[#06210f] shadow-lg shadow-black/40 hover:brightness-110 transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+>
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M3 21l1.7-4.6A9 9 0 1 1 8 19.6L3 21z" />
+    <path d="M8.5 12h.01M12 12h.01M15.5 12h.01" stroke-width="2.6" />
+  </svg>
+  {dict.contact.floatingCta}
+</a>

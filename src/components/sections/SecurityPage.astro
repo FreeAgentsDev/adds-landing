@@ -1,7 +1,7 @@
 ---
 import type { Dictionary } from '../../content';
 import type { Locale } from '../../i18n/config';
-import { CONTACT } from '../../content/shared';
+import { freeCheckHref } from '../../lib/whatsapp';
 import { localePath } from '../../i18n/utils';
 
 interface Props {
@@ -11,7 +11,7 @@ interface Props {
 
 const { locale, dict } = Astro.props;
 const p = dict.securityPage;
-const wa = `https://wa.me/${CONTACT.whatsappNumber}?text=${encodeURIComponent(p.whatsappMessage)}`;
+const wa = freeCheckHref(dict);
 const portfolioHref = 'https://m1guedev.freeagentsdev.com/';
 ---
 <div class="pt-16">
